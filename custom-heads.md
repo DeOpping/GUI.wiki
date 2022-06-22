@@ -1,6 +1,6 @@
 **We support a multitude of ways to add custom heads!**
 
->1. [minecraft-heads.com](https://minecraft-heads.com/custom-heads) URL:Minecraft-URL not Value
+>1. [minecraft-heads.com](https://minecraft-heads.com/custom-heads) URL *(Minecraft-URL not Value)*:
 >```YML
 >  'custom-head':
 >    material: 'PLAYER_HEAD' # Use 'PLAYER_HEAD' for 1.13+ | Use 'SKULL' for below 1.13
