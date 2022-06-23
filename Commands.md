@@ -25,6 +25,8 @@
 >    - '<Sender>;(CommandType) <Command>' # This will default the click type to 'LEFT'
 >    - '<ClickType>;<Sender>;<Command>'
 >```
+# Sender
+> There can only be two types of senders; 'player' or 'console' (not case-sensitive)!
 # Command Types
 > There are a variety of command types you can use:
 >```YML
