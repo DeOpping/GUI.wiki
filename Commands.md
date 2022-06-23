@@ -38,8 +38,9 @@
 >    commands:
 >    - '<Command>'
 >    - '[message] <Message>' # This will send a message to the player!
->    - '[update]' # This will update the GUI, basically what it would look like after clicking the item!
 >    - '[menu] <MenuName>' # This will open another menu from the 'menus' folder! The menu name is just the file name!
+>    - '[update]' # This will update the menu, basically what it would look like after clicking the item!
+>    - '[close]' # This will close the menu!
 >```
 # Click Types
 > You can use any click type! This means the command will only execute if the player clicks the item a specific way!
